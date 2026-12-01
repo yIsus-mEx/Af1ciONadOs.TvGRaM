@@ -8,15 +8,7 @@
       "image": "",
       "stations": [
         {
-          "name": "07:30 | [PRONTO] | MUNDIAL SUB-17 | Grecia vs Ecuador",
-          "image": "",
-          "url": "https://streamxhd1.com/live1.php?stream=dsports2",
-          "isHost": "true",
-          "referer": "https://streamxhd.com",
-          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        {
-          "name": "08:00 | [PRONTO] | Mundial Sub-17 | Egipto vs Colombia",
+          "name": "08:00 | [EN VIVO] | Mundial Sub-17 | Egipto vs Colombia",
           "image": "https://i.postimg.cc/59BDhCPY/Liga-Colombiana.png",
           "url": "https://streamxhd1.com/live1.php?stream=dsports",
           "isHost": "true",
@@ -27,6 +19,14 @@
           "name": "10:00 | [PRONTO] | Copa de Alemania | Holstein Kiel vs FC Köln",
           "image": "",
           "url": "https://streamxhd1.com/live1.php?stream=dsportsplus",
+          "isHost": "true",
+          "referer": "https://streamxhd.com",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        {
+          "name": "10:00 | [PRONTO] | Copa de Alemania | Stuttgart vs Dynamo Dresden",
+          "image": "",
+          "url": "https://streamxhd1.com/live1.php?stream=dsports2",
           "isHost": "true",
           "referer": "https://streamxhd.com",
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
