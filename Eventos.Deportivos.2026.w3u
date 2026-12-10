@@ -4,35 +4,11 @@
   "image": "",
   "groups": [
     {
-      "name": "Agenda - Miércoles, 09 De Diciembre De 2026",
+      "name": "Agenda - Jueves, 10 De Diciembre De 2026",
       "image": "",
       "stations": [
         {
-          "name": "19:07 | [EN VIVO] | LIGA MX FEMENIL | Guadalajara vs Monterrey",
-          "image": "https://i.postimg.cc/sgRFRgQv/Liga-MX.jpg",
-          "url": "https://streamxhd1.com/live1.php?stream=amazon1",
-          "isHost": "true",
-          "referer": "https://streamxhd.com",
-          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        {
-          "name": "19:07 | [EN VIVO] | LIGA MX FEMENIL | Guadalajara vs Monterrey",
-          "image": "https://i.postimg.cc/sgRFRgQv/Liga-MX.jpg",
-          "url": "https://streamxhd1.com/live1.php?stream=universo",
-          "isHost": "true",
-          "referer": "https://streamxhd.com",
-          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        {
-          "name": "19:07 | [EN VIVO] | LIGA MX FEMENIL | Guadalajara vs Monterrey",
-          "image": "https://i.postimg.cc/sgRFRgQv/Liga-MX.jpg",
-          "url": "https://streamxhd1.com/live1.php?stream=fox_deportes_usa",
-          "isHost": "true",
-          "referer": "https://streamxhd.com",
-          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        {
-          "name": "06:30 | [PRONTO] | MUNDIAL SUB-17 | España vs Senegal",
+          "name": "05:30 | [PRONTO] | MUNDIAL SUB-17 | España vs Senegal",
           "image": "",
           "url": "https://streamxhd1.com/live1.php?stream=dsports",
           "isHost": "true",
@@ -40,7 +16,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "08:30 | [PRONTO] | CONFERENCE LEAGUE | Kairat Almaty vs Universitatea Craiova",
+          "name": "07:30 | [PRONTO] | CONFERENCE LEAGUE | Kairat Almaty vs Universitatea Craiova",
           "image": "",
           "url": "https://streamxhd1.com/live1.php?stream=disney2",
           "isHost": "true",
@@ -48,7 +24,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "09:00 | [PRONTO] | MUNDIAL SUB-17 | Francia vs Italia | Semifinal",
+          "name": "08:00 | [PRONTO] | MUNDIAL SUB-17 | Francia vs Italia | Semifinal",
           "image": "",
           "url": "https://streamxhd1.com/live1.php?stream=dsports2",
           "isHost": "true",
@@ -56,7 +32,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "10:45 | [PRONTO] | CONFERENCE LEAGUE | Riga vs Atalanta",
+          "name": "09:45 | [PRONTO] | CONFERENCE LEAGUE | Riga vs Atalanta",
           "image": "",
           "url": "https://streamxhd1.com/live1.php?stream=disney12",
           "isHost": "true",
@@ -64,7 +40,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "10:45 | [PRONTO] | CONFERENCE LEAGUE | Getafe vs Inter Escaldes",
+          "name": "09:45 | [PRONTO] | CONFERENCE LEAGUE | Getafe vs Inter Escaldes",
           "image": "",
           "url": "https://streamxhd1.com/live1.php?stream=disney13",
           "isHost": "true",
@@ -72,7 +48,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "10:45 | [PRONTO] | CONFERENCE LEAGUE | Freiburg vs Panathinaikos",
+          "name": "09:45 | [PRONTO] | CONFERENCE LEAGUE | Freiburg vs Panathinaikos",
           "image": "",
           "url": "https://streamxhd1.com/live1.php?stream=disney14",
           "isHost": "true",
@@ -80,7 +56,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "10:45 | [PRONTO] | CONFERENCE LEAGUE | Copenhague vs Lugano",
+          "name": "09:45 | [PRONTO] | CONFERENCE LEAGUE | Copenhague vs Lugano",
           "image": "",
           "url": "https://streamxhd1.com/live1.php?stream=disney15",
           "isHost": "true",
@@ -88,7 +64,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "10:45 | [PRONTO] | CONFERENCE LEAGUE | Trabzonspor vs Jablonec",
+          "name": "09:45 | [PRONTO] | CONFERENCE LEAGUE | Trabzonspor vs Jablonec",
           "image": "",
           "url": "https://streamxhd1.com/live1.php?stream=disney16",
           "isHost": "true",
@@ -96,7 +72,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "10:45 | [PRONTO] | CONFERENCE LEAGUE | Brann vs Sporting Braga",
+          "name": "09:45 | [PRONTO] | CONFERENCE LEAGUE | Brann vs Sporting Braga",
           "image": "",
           "url": "https://streamxhd1.com/live1.php?stream=disney17",
           "isHost": "true",
@@ -104,7 +80,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "10:45 | [PRONTO] | CONFERENCE LEAGUE | Iberia 1999 vs Estrella Roja",
+          "name": "09:45 | [PRONTO] | CONFERENCE LEAGUE | Iberia 1999 vs Estrella Roja",
           "image": "",
           "url": "https://streamxhd1.com/live1.php?stream=disney18",
           "isHost": "true",
@@ -112,7 +88,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "10:45 | [PRONTO] | CONFERENCE LEAGUE | Lincoln Red Imps vs Midtjylland",
+          "name": "09:45 | [PRONTO] | CONFERENCE LEAGUE | Lincoln Red Imps vs Midtjylland",
           "image": "",
           "url": "https://streamxhd1.com/live1.php?stream=disney19",
           "isHost": "true",
@@ -120,7 +96,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "10:45 | [PRONTO] | CONFERENCE LEAGUE | KuPS vs CSKA Sofia",
+          "name": "09:45 | [PRONTO] | CONFERENCE LEAGUE | KuPS vs CSKA Sofia",
           "image": "",
           "url": "https://streamxhd1.com/live1.php?stream=disney20",
           "isHost": "true",
@@ -128,7 +104,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "10:45 | [PRONTO] | EUROPA LEAGUE | Hapoel Beer Sheva vs Juventus",
+          "name": "09:45 | [PRONTO] | EUROPA LEAGUE | Hapoel Beer Sheva vs Juventus",
           "image": "",
           "url": "https://streamxhd1.com/live1.php?stream=espn",
           "isHost": "true",
@@ -136,7 +112,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "10:45 | [PRONTO] | EUROPA LEAGUE | Hapoel Beer Sheva vs Juventus",
+          "name": "09:45 | [PRONTO] | EUROPA LEAGUE | Hapoel Beer Sheva vs Juventus",
           "image": "",
           "url": "https://streamxhd1.com/live1.php?stream=disney3",
           "isHost": "true",
@@ -144,7 +120,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "10:45 | [PRONTO] | EUROPA LEAGUE | Olympique Marsella vs Celta de Vigo",
+          "name": "09:45 | [PRONTO] | EUROPA LEAGUE | Olympique Marsella vs Celta de Vigo",
           "image": "https://i.postimg.cc/g2TS7XmQ/La-Liga.png",
           "url": "https://streamxhd1.com/live1.php?stream=espn2",
           "isHost": "true",
@@ -152,7 +128,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "10:45 | [PRONTO] | EUROPA LEAGUE | Olympique Marsella vs Celta de Vigo",
+          "name": "09:45 | [PRONTO] | EUROPA LEAGUE | Olympique Marsella vs Celta de Vigo",
           "image": "https://i.postimg.cc/g2TS7XmQ/La-Liga.png",
           "url": "https://streamxhd1.com/live1.php?stream=disney4",
           "isHost": "true",
@@ -160,7 +136,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "10:45 | [PRONTO] | EUROPA LEAGUE | Jagiellonia vs Crystal Palace",
+          "name": "09:45 | [PRONTO] | EUROPA LEAGUE | Jagiellonia vs Crystal Palace",
           "image": "",
           "url": "https://streamxhd1.com/live1.php?stream=espn5",
           "isHost": "true",
@@ -168,7 +144,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "10:45 | [PRONTO] | EUROPA LEAGUE | Jagiellonia vs Crystal Palace",
+          "name": "09:45 | [PRONTO] | EUROPA LEAGUE | Jagiellonia vs Crystal Palace",
           "image": "",
           "url": "https://streamxhd1.com/live1.php?stream=disney5",
           "isHost": "true",
@@ -176,7 +152,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "10:45 | [PRONTO] | EUROPA LEAGUE | Omonia vs Celtic",
+          "name": "09:45 | [PRONTO] | EUROPA LEAGUE | Omonia vs Celtic",
           "image": "",
           "url": "https://streamxhd1.com/live1.php?stream=disney6",
           "isHost": "true",
@@ -184,7 +160,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "10:45 | [PRONTO] | EUROPA LEAGUE | Anderlecht vs Hoffenheim",
+          "name": "09:45 | [PRONTO] | EUROPA LEAGUE | Anderlecht vs Hoffenheim",
           "image": "",
           "url": "https://streamxhd1.com/live1.php?stream=espn7",
           "isHost": "true",
@@ -192,7 +168,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "10:45 | [PRONTO] | EUROPA LEAGUE | Anderlecht vs Hoffenheim",
+          "name": "09:45 | [PRONTO] | EUROPA LEAGUE | Anderlecht vs Hoffenheim",
           "image": "",
           "url": "https://streamxhd1.com/live1.php?stream=disney7",
           "isHost": "true",
@@ -200,7 +176,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "10:45 | [PRONTO] | EUROPA LEAGUE | Rennes vs Dinamo Zagreb",
+          "name": "09:45 | [PRONTO] | EUROPA LEAGUE | Rennes vs Dinamo Zagreb",
           "image": "",
           "url": "https://streamxhd1.com/live1.php?stream=espn3",
           "isHost": "true",
@@ -208,7 +184,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "10:45 | [PRONTO] | EUROPA LEAGUE | Rennes vs Dinamo Zagreb",
+          "name": "09:45 | [PRONTO] | EUROPA LEAGUE | Rennes vs Dinamo Zagreb",
           "image": "",
           "url": "https://streamxhd1.com/live1.php?stream=disney8",
           "isHost": "true",
@@ -216,7 +192,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "10:45 | [PRONTO] | EUROPA LEAGUE | AZ Alkmaar vs Sturm Graz",
+          "name": "09:45 | [PRONTO] | EUROPA LEAGUE | AZ Alkmaar vs Sturm Graz",
           "image": "",
           "url": "https://streamxhd1.com/live1.php?stream=espn4",
           "isHost": "true",
@@ -224,7 +200,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "10:45 | [PRONTO] | EUROPA LEAGUE | AZ Alkmaar vs Sturm Graz",
+          "name": "09:45 | [PRONTO] | EUROPA LEAGUE | AZ Alkmaar vs Sturm Graz",
           "image": "",
           "url": "https://streamxhd1.com/live1.php?stream=disney9",
           "isHost": "true",
@@ -232,7 +208,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "10:45 | [PRONTO] | EUROPA LEAGUE | Celje vs Olympiacos",
+          "name": "09:45 | [PRONTO] | EUROPA LEAGUE | Celje vs Olympiacos",
           "image": "",
           "url": "https://streamxhd1.com/live1.php?stream=disney10",
           "isHost": "true",
@@ -240,7 +216,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "10:45 | [PRONTO] | EUROPA LEAGUE | Ararat-Armenia vs NEC Nijmegen",
+          "name": "09:45 | [PRONTO] | EUROPA LEAGUE | Ararat-Armenia vs NEC Nijmegen",
           "image": "",
           "url": "https://streamxhd1.com/live1.php?stream=disney11",
           "isHost": "true",
@@ -248,7 +224,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "10:45 | [PRONTO] | Euroliga | Fenerbahçe vs Anadolu Efes",
+          "name": "09:45 | [PRONTO] | Euroliga | Fenerbahçe vs Anadolu Efes",
           "image": "https://i.postimg.cc/52NTTWv9/NBA.png",
           "url": "https://streamxhd1.com/live1.php?stream=dsportsplus",
           "isHost": "true",
@@ -256,7 +232,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "13:00 | [PRONTO] | CONFERENCE LEAGUE | Brighton vs Mónaco",
+          "name": "12:00 | [PRONTO] | CONFERENCE LEAGUE | Brighton vs Mónaco",
           "image": "",
           "url": "https://streamxhd1.com/live1.php?stream=disney30",
           "isHost": "true",
@@ -264,7 +240,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "13:00 | [PRONTO] | CONFERENCE LEAGUE | Sint-Truiden vs Ajax",
+          "name": "12:00 | [PRONTO] | CONFERENCE LEAGUE | Sint-Truiden vs Ajax",
           "image": "",
           "url": "https://streamxhd1.com/live1.php?stream=disney1",
           "isHost": "true",
@@ -272,7 +248,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "13:00 | [PRONTO] | EUROPA LEAGUE | AC Milan vs Sunderland",
+          "name": "12:00 | [PRONTO] | EUROPA LEAGUE | AC Milan vs Sunderland",
           "image": "",
           "url": "https://streamxhd1.com/live1.php?stream=disney21",
           "isHost": "true",
@@ -280,7 +256,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "13:00 | [PRONTO] | EUROPA LEAGUE | Benfica vs OFI Creta",
+          "name": "12:00 | [PRONTO] | EUROPA LEAGUE | Benfica vs OFI Creta",
           "image": "",
           "url": "https://streamxhd1.com/live1.php?stream=disney22",
           "isHost": "true",
@@ -288,7 +264,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "13:00 | [PRONTO] | EUROPA LEAGUE | Bayer Leverkusen vs Beşiktaş",
+          "name": "12:00 | [PRONTO] | EUROPA LEAGUE | Bayer Leverkusen vs Beşiktaş",
           "image": "",
           "url": "https://streamxhd1.com/live1.php?stream=disney23",
           "isHost": "true",
@@ -296,7 +272,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "13:00 | [PRONTO] | EUROPA LEAGUE | Real Sociedad vs Torreense",
+          "name": "12:00 | [PRONTO] | EUROPA LEAGUE | Real Sociedad vs Torreense",
           "image": "",
           "url": "https://streamxhd1.com/live1.php?stream=disney24",
           "isHost": "true",
@@ -304,7 +280,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "13:00 | [PRONTO] | EUROPA LEAGUE | Olympique Lyon vs Union Saint-Gilloise",
+          "name": "12:00 | [PRONTO] | EUROPA LEAGUE | Olympique Lyon vs Union Saint-Gilloise",
           "image": "",
           "url": "https://streamxhd1.com/live1.php?stream=disney25",
           "isHost": "true",
@@ -312,7 +288,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "13:00 | [PRONTO] | EUROPA LEAGUE | Bournemouth vs Viktoria Plzen",
+          "name": "12:00 | [PRONTO] | EUROPA LEAGUE | Bournemouth vs Viktoria Plzen",
           "image": "",
           "url": "https://streamxhd1.com/live1.php?stream=disney26",
           "isHost": "true",
@@ -320,7 +296,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "13:00 | [PRONTO] | EUROPA LEAGUE | Salzburg vs Sparta Praga",
+          "name": "12:00 | [PRONTO] | EUROPA LEAGUE | Salzburg vs Sparta Praga",
           "image": "",
           "url": "https://streamxhd1.com/live1.php?stream=disney27",
           "isHost": "true",
@@ -328,7 +304,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "13:00 | [PRONTO] | EUROPA LEAGUE | Lech Poznan vs Ferencváros",
+          "name": "12:00 | [PRONTO] | EUROPA LEAGUE | Lech Poznan vs Ferencváros",
           "image": "",
           "url": "https://streamxhd1.com/live1.php?stream=disney28",
           "isHost": "true",
@@ -336,7 +312,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "13:00 | [PRONTO] | EUROPA LEAGUE | Levski Sofia vs Lillestrøm",
+          "name": "12:00 | [PRONTO] | EUROPA LEAGUE | Levski Sofia vs Lillestrøm",
           "image": "",
           "url": "https://streamxhd1.com/live1.php?stream=disney29",
           "isHost": "true",
@@ -344,7 +320,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "17:00 | [PRONTO] | COPA ECUADOR | Independiente del Valle vs Universidad Católica",
+          "name": "16:00 | [PRONTO] | COPA ECUADOR | Independiente del Valle vs Universidad Católica",
           "image": "",
           "url": "https://streamxhd1.com/live1.php?stream=zapping_ec",
           "isHost": "true",
@@ -352,7 +328,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "17:00 | [PRONTO] | NBA | Chicago Bulls vs Orlando Magic",
+          "name": "16:00 | [PRONTO] | NBA | Chicago Bulls vs Orlando Magic",
           "image": "https://i.postimg.cc/52NTTWv9/NBA.png",
           "url": "https://streamxhd1.com/live1.php?stream=nba1",
           "isHost": "true",
@@ -360,7 +336,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "17:00 | [PRONTO] | NBA | Detroit Pistons vs Philadelphia 76ers",
+          "name": "16:00 | [PRONTO] | NBA | Detroit Pistons vs Philadelphia 76ers",
           "image": "https://i.postimg.cc/52NTTWv9/NBA.png",
           "url": "https://streamxhd1.com/live1.php?stream=nba2",
           "isHost": "true",
@@ -368,7 +344,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "17:00 | [PRONTO] | NBA | New York Knicks vs Charlotte Hornets",
+          "name": "16:00 | [PRONTO] | NBA | New York Knicks vs Charlotte Hornets",
           "image": "https://i.postimg.cc/52NTTWv9/NBA.png",
           "url": "https://streamxhd1.com/live1.php?stream=nba3",
           "isHost": "true",
@@ -376,7 +352,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "17:00 | [PRONTO] | NBA | Indiana Pacers vs Washington Wizards",
+          "name": "16:00 | [PRONTO] | NBA | Indiana Pacers vs Washington Wizards",
           "image": "https://i.postimg.cc/52NTTWv9/NBA.png",
           "url": "https://streamxhd1.com/live1.php?stream=nba4",
           "isHost": "true",
@@ -384,7 +360,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "17:30 | [PRONTO] | NBA | Cleveland Cavaliers vs Miami Heat",
+          "name": "16:30 | [PRONTO] | NBA | Cleveland Cavaliers vs Miami Heat",
           "image": "https://i.postimg.cc/52NTTWv9/NBA.png",
           "url": "https://streamxhd1.com/live1.php?stream=nba5",
           "isHost": "true",
@@ -392,7 +368,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "17:30 | [PRONTO] | NBA | New Orleans Pelicans vs Brooklyn Nets",
+          "name": "16:30 | [PRONTO] | NBA | New Orleans Pelicans vs Brooklyn Nets",
           "image": "https://i.postimg.cc/52NTTWv9/NBA.png",
           "url": "https://streamxhd1.com/live1.php?stream=nba6",
           "isHost": "true",
@@ -400,7 +376,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "18:00 | [PRONTO] | NBA | Toronto Raptors vs Milwaukee Bucks",
+          "name": "17:00 | [PRONTO] | NBA | Toronto Raptors vs Milwaukee Bucks",
           "image": "https://i.postimg.cc/52NTTWv9/NBA.png",
           "url": "https://streamxhd1.com/live1.php?stream=nba7",
           "isHost": "true",
@@ -408,7 +384,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "18:00 | [PRONTO] | NBA | Portland Trail Blazers vs Dallas Mavericks",
+          "name": "17:00 | [PRONTO] | NBA | Portland Trail Blazers vs Dallas Mavericks",
           "image": "https://i.postimg.cc/52NTTWv9/NBA.png",
           "url": "https://streamxhd1.com/live1.php?stream=nba8",
           "isHost": "true",
@@ -416,7 +392,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "19:00 | [PRONTO] | LIGA MX | Cruz Azul vs Guadalajara",
+          "name": "18:00 | [PRONTO] | LIGA MX | Cruz Azul vs Guadalajara",
           "image": "https://i.postimg.cc/sgRFRgQv/Liga-MX.jpg",
           "url": "https://streamxhd1.com/live1.php?stream=canal5mx",
           "isHost": "true",
@@ -424,7 +400,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "19:00 | [PRONTO] | LIGA MX | Cruz Azul vs Guadalajara",
+          "name": "18:00 | [PRONTO] | LIGA MX | Cruz Azul vs Guadalajara",
           "image": "https://i.postimg.cc/sgRFRgQv/Liga-MX.jpg",
           "url": "https://streamxhd1.com/live1.php?stream=tudnmx",
           "isHost": "true",
@@ -432,7 +408,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "19:00 | [PRONTO] | LIGA MX | Cruz Azul vs Guadalajara",
+          "name": "18:00 | [PRONTO] | LIGA MX | Cruz Azul vs Guadalajara",
           "image": "https://i.postimg.cc/sgRFRgQv/Liga-MX.jpg",
           "url": "https://streamxhd1.com/live1.php?stream=azteca7",
           "isHost": "true",
@@ -440,7 +416,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "19:00 | [PRONTO] | LIGA MX | Cruz Azul vs Guadalajara",
+          "name": "18:00 | [PRONTO] | LIGA MX | Cruz Azul vs Guadalajara",
           "image": "https://i.postimg.cc/sgRFRgQv/Liga-MX.jpg",
           "url": "https://streamxhd1.com/live1.php?stream=tudn_usa",
           "isHost": "true",
@@ -448,7 +424,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "19:00 | [PRONTO] | NBA | Oklahoma City Thunder vs Phoenix Suns",
+          "name": "18:00 | [PRONTO] | NBA | Oklahoma City Thunder vs Phoenix Suns",
           "image": "https://i.postimg.cc/52NTTWv9/NBA.png",
           "url": "https://streamxhd1.com/live1.php?stream=nba9",
           "isHost": "true",
@@ -456,7 +432,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "20:00 | [PRONTO] | NBA | Minnesota Timberwolves vs Sacramento Kings",
+          "name": "19:00 | [PRONTO] | NBA | Minnesota Timberwolves vs Sacramento Kings",
           "image": "https://i.postimg.cc/52NTTWv9/NBA.png",
           "url": "https://streamxhd1.com/live1.php?stream=nba10",
           "isHost": "true",
@@ -464,7 +440,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "20:00 | [PRONTO] | NBA | Denver Nuggets vs Golden State Warriors",
+          "name": "19:00 | [PRONTO] | NBA | Denver Nuggets vs Golden State Warriors",
           "image": "https://i.postimg.cc/52NTTWv9/NBA.png",
           "url": "https://streamxhd1.com/live1.php?stream=nba11",
           "isHost": "true",
@@ -472,7 +448,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "20:00 | [PRONTO] | NBA | Utah Jazz vs Los Angeles Lakers",
+          "name": "19:00 | [PRONTO] | NBA | Utah Jazz vs Los Angeles Lakers",
           "image": "https://i.postimg.cc/52NTTWv9/NBA.png",
           "url": "https://streamxhd1.com/live1.php?stream=nba12",
           "isHost": "true",
@@ -480,7 +456,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "17:30 | [FINALIZADO] | LIGA COLOMBIA | Atlético Nacional vs Once Caldas",
+          "name": "16:30 | [FINALIZADO] | LIGA COLOMBIA | Atlético Nacional vs Once Caldas",
           "image": "https://i.postimg.cc/59BDhCPY/Liga-Colombiana.png",
           "url": "https://streamxhd1.com/live1.php?stream=winsports",
           "isHost": "true",
@@ -488,9 +464,33 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "17:30 | [FINALIZADO] | LIGA COLOMBIA | Independiente Santa Fe vs Independiente Medellín",
+          "name": "16:30 | [FINALIZADO] | LIGA COLOMBIA | Independiente Santa Fe vs Independiente Medellín",
           "image": "https://i.postimg.cc/59BDhCPY/Liga-Colombiana.png",
           "url": "https://streamxhd1.com/live1.php?stream=winplus",
+          "isHost": "true",
+          "referer": "https://streamxhd.com",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        {
+          "name": "18:07 | [FINALIZADO] | LIGA MX FEMENIL | Guadalajara vs Monterrey",
+          "image": "https://i.postimg.cc/sgRFRgQv/Liga-MX.jpg",
+          "url": "https://streamxhd1.com/live1.php?stream=amazon1",
+          "isHost": "true",
+          "referer": "https://streamxhd.com",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        {
+          "name": "18:07 | [FINALIZADO] | LIGA MX FEMENIL | Guadalajara vs Monterrey",
+          "image": "https://i.postimg.cc/sgRFRgQv/Liga-MX.jpg",
+          "url": "https://streamxhd1.com/live1.php?stream=universo",
+          "isHost": "true",
+          "referer": "https://streamxhd.com",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        {
+          "name": "18:07 | [FINALIZADO] | LIGA MX FEMENIL | Guadalajara vs Monterrey",
+          "image": "https://i.postimg.cc/sgRFRgQv/Liga-MX.jpg",
+          "url": "https://streamxhd1.com/live1.php?stream=fox_deportes_usa",
           "isHost": "true",
           "referer": "https://streamxhd.com",
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
