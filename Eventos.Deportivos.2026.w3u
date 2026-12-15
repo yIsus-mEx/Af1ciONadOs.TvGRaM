@@ -8,23 +8,7 @@
       "image": "",
       "stations": [
         {
-          "name": "14:50 | [EN VIVO] | LIGA ARABIA SAUDITA | Al Hazem vs Al Qadisiya",
-          "image": "",
-          "url": "https://streamxhd1.com/live1.php?stream=fox_deportes_usa",
-          "isHost": "true",
-          "referer": "https://streamxhd.com",
-          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        {
-          "name": "17:30 | [PRONTO] | LIGA ARABIA SAUDITA | Al Ahli vs Al Ettifaq",
-          "image": "",
-          "url": "https://streamxhd1.com/live1.php?stream=sporttvbr1",
-          "isHost": "true",
-          "referer": "https://streamxhd.com",
-          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        {
-          "name": "18:00 | [PRONTO] | COPA DEL REY | Zamora vs Real Betis",
+          "name": "18:00 | [EN VIVO] | COPA DEL REY | Zamora vs Real Betis",
           "image": "",
           "url": "https://streamxhd1.com/live1.php?stream=disney1",
           "isHost": "true",
@@ -32,7 +16,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "18:00 | [PRONTO] | COPA DEL REY | CE Europa vs Málaga",
+          "name": "18:00 | [EN VIVO] | COPA DEL REY | CE Europa vs Málaga",
           "image": "",
           "url": "https://streamxhd1.com/live1.php?stream=disney2",
           "isHost": "true",
@@ -107,6 +91,14 @@
           "name": "20:00 | [PRONTO] | COPA ITALIA | Bologna vs Palermo",
           "image": "",
           "url": "https://streamxhd1.com/live1.php?stream=dsportspe",
+          "isHost": "true",
+          "referer": "https://streamxhd.com",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        {
+          "name": "23:00 | [PRONTO] | SUPERCOPA BRASIL SUB-17 | Corinthians vs Athletico Paranaense",
+          "image": "https://i.postimg.cc/0NPq7y9x/Liga-Brasil.png",
+          "url": "https://streamxhd1.com/live1.php?stream=sporttvbr1",
           "isHost": "true",
           "referer": "https://streamxhd.com",
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
