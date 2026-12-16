@@ -8,7 +8,7 @@
       "image": "",
       "stations": [
         {
-          "name": "16:00 | [PRONTO] | LIGA ARABIA SAUDITA | Al Fayha vs Al Nassr",
+          "name": "16:00 | [EN VIVO] | LIGA ARABIA SAUDITA | Al Fayha vs Al Nassr",
           "image": "",
           "url": "https://stream04.xyz/libre/live1.php?stream=fox_deportes_usa",
           "isHost": "true",
@@ -16,7 +16,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "16:00 | [PRONTO] | COPA INTERCONTINENTAL | PSG vs Mamelodi Sundowns",
+          "name": "16:00 | [EN VIVO] | COPA INTERCONTINENTAL | PSG vs Mamelodi Sundowns",
           "image": "",
           "url": "https://stream04.xyz/libre/live1.php?stream=tudnmx",
           "isHost": "true",
@@ -24,7 +24,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "16:00 | [PRONTO] | COPA INTERCONTINENTAL | PSG vs Mamelodi Sundowns",
+          "name": "16:00 | [EN VIVO] | COPA INTERCONTINENTAL | PSG vs Mamelodi Sundowns",
           "image": "",
           "url": "https://stream04.xyz/libre/live1.php?stream=sporttvbr1",
           "isHost": "true",
