@@ -8,31 +8,7 @@
       "image": "",
       "stations": [
         {
-          "name": "15:00 | [PRONTO] | CONMEBOL Copa Libertadores y Sudamericana 2027 | Sorteo",
-          "image": "https://i.postimg.cc/yxj9Fj7c/Copa-Sudamericana.png",
-          "url": "https://streamxhd1.com/live1.php?stream=disney1",
-          "isHost": "true",
-          "referer": "https://streamxhd.com",
-          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        {
-          "name": "15:00 | [PRONTO] | CONMEBOL Copa Libertadores y Sudamericana 2027 | Sorteo",
-          "image": "https://i.postimg.cc/yxj9Fj7c/Copa-Sudamericana.png",
-          "url": "https://streamxhd1.com/live1.php?stream=espn",
-          "isHost": "true",
-          "referer": "https://streamxhd.com",
-          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        {
-          "name": "16:00 | [PRONTO] | LIGA ARABIA SAUDITA | Al Hilal vs Abha",
-          "image": "",
-          "url": "https://streamxhd1.com/live1.php?stream=fox_deportes_usa",
-          "isHost": "true",
-          "referer": "https://streamxhd.com",
-          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        {
-          "name": "18:00 | [PRONTO] | COPA DEL REY | Cádiz vs Sporting Gijón",
+          "name": "18:00 | [EN VIVO] | COPA DEL REY | Cádiz vs Sporting Gijón",
           "image": "",
           "url": "https://streamxhd1.com/live1.php?stream=disney2",
           "isHost": "true",
@@ -40,7 +16,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "18:00 | [PRONTO] | COPA DEL REY | FC Andorra vs Tenerife",
+          "name": "18:00 | [EN VIVO] | COPA DEL REY | FC Andorra vs Tenerife",
           "image": "",
           "url": "https://streamxhd1.com/live1.php?stream=disney3",
           "isHost": "true",
@@ -51,6 +27,14 @@
           "name": "20:00 | [PRONTO] | COPA DEL REY | Real Ávila vs Real Madrid",
           "image": "",
           "url": "https://streamxhd1.com/live1.php?stream=disney4",
+          "isHost": "true",
+          "referer": "https://streamxhd.com",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        {
+          "name": "20:00 | [PRONTO] | COPA DEL REY | Real Ávila vs Real Madrid",
+          "image": "",
+          "url": "https://streamxhd1.com/live1.php?stream=espn",
           "isHost": "true",
           "referer": "https://streamxhd.com",
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
@@ -304,6 +288,14 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
+          "name": "17:00 | [PRONTO] | SUPERLIGA TURQUÍA | Kasımpaşa vs Fenerbahçe",
+          "image": "https://i.postimg.cc/FRz8xfqD/Liga-Turca.jpg",
+          "url": "https://streamxhd1.com/live1.php?stream=disney1",
+          "isHost": "true",
+          "referer": "https://streamxhd.com",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        {
           "name": "17:30 | [PRONTO] | SERIE A | Frosinone vs Lazio",
           "image": "https://i.postimg.cc/cChTB6Dy/Serie-A.png",
           "url": "https://streamxhd1.com/live1.php?stream=espn2",
@@ -443,6 +435,14 @@
           "name": "02:00 | [PRONTO] | MLS | Vancouver Whitecaps vs New England Revolution",
           "image": "https://i.postimg.cc/BQwBSrkS/MLS.png",
           "url": "https://streamxhd1.com/live1.php?stream=appletv1",
+          "isHost": "true",
+          "referer": "https://streamxhd.com",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        {
+          "name": "02:00 | [PRONTO] | MLS | Vancouver Whitecaps vs New England Revolution",
+          "image": "https://i.postimg.cc/BQwBSrkS/MLS.png",
+          "url": "https://streamxhd1.com/live1.php?stream=fox_deportes_usa",
           "isHost": "true",
           "referer": "https://streamxhd.com",
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
