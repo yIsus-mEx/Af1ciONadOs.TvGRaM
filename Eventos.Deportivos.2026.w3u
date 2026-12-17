@@ -4,19 +4,11 @@
   "image": "",
   "groups": [
     {
-      "name": "Agenda - Miércoles, 16 De Diciembre De 2026",
+      "name": "Agenda - Jueves, 17 De Diciembre De 2026",
       "image": "",
       "stations": [
         {
-          "name": "20:45 | [EN VIVO] | COPA PORTUGAL | Sporting Lisboa vs Atlético CP",
-          "image": "https://i.postimg.cc/MG0sps1h/primeira-liga.png",
-          "url": "https://stream04.xyz/libre/live1.php?stream=evento1",
-          "isHost": "true",
-          "referer": "https://streamxhd.com",
-          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        {
-          "name": "00:00 | [PRONTO] | NBA | Washington Wizards vs Boston Celtics",
+          "name": "00:00 | [EN VIVO] | NBA | Washington Wizards vs Boston Celtics",
           "image": "https://i.postimg.cc/52NTTWv9/NBA.png",
           "url": "https://stream04.xyz/libre/live1.php?stream=espn2",
           "isHost": "true",
@@ -24,7 +16,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "00:00 | [PRONTO] | NBA | Washington Wizards vs Boston Celtics",
+          "name": "00:00 | [EN VIVO] | NBA | Washington Wizards vs Boston Celtics",
           "image": "https://i.postimg.cc/52NTTWv9/NBA.png",
           "url": "https://stream04.xyz/libre/live1.php?stream=nba1",
           "isHost": "true",
@@ -32,7 +24,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "00:00 | [PRONTO] | NBA | Golden State Warriors vs Indiana Pacers",
+          "name": "00:00 | [EN VIVO] | NBA | Golden State Warriors vs Indiana Pacers",
           "image": "https://i.postimg.cc/52NTTWv9/NBA.png",
           "url": "https://stream04.xyz/libre/live1.php?stream=nba2",
           "isHost": "true",
@@ -40,7 +32,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "00:00 | [PRONTO] | NBA | Cleveland Cavaliers vs Orlando Magic",
+          "name": "00:00 | [EN VIVO] | NBA | Cleveland Cavaliers vs Orlando Magic",
           "image": "https://i.postimg.cc/52NTTWv9/NBA.png",
           "url": "https://stream04.xyz/libre/live1.php?stream=nba3",
           "isHost": "true",
@@ -48,7 +40,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "00:00 | [PRONTO] | NBA | Phoenix Suns vs Detroit Pistons",
+          "name": "00:00 | [EN VIVO] | NBA | Phoenix Suns vs Detroit Pistons",
           "image": "https://i.postimg.cc/52NTTWv9/NBA.png",
           "url": "https://stream04.xyz/libre/live1.php?stream=nba4",
           "isHost": "true",
@@ -56,7 +48,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "00:00 | [PRONTO] | NBA | Los Angeles Clippers vs Charlotte Hornets",
+          "name": "00:00 | [EN VIVO] | NBA | Los Angeles Clippers vs Charlotte Hornets",
           "image": "https://i.postimg.cc/52NTTWv9/NBA.png",
           "url": "https://stream04.xyz/libre/live1.php?stream=nba5",
           "isHost": "true",
@@ -64,7 +56,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "00:30 | [PRONTO] | LIGA COLOMBIA | Atlético Bucaramanga vs Independiente Santa Fe",
+          "name": "00:30 | [EN VIVO] | LIGA COLOMBIA | Atlético Bucaramanga vs Independiente Santa Fe",
           "image": "https://i.postimg.cc/59BDhCPY/Liga-Colombiana.png",
           "url": "https://stream04.xyz/libre/live1.php?stream=winplus",
           "isHost": "true",
@@ -72,7 +64,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "00:30 | [PRONTO] | NBA | San Antonio Spurs vs Toronto Raptors",
+          "name": "00:30 | [EN VIVO] | NBA | San Antonio Spurs vs Toronto Raptors",
           "image": "https://i.postimg.cc/52NTTWv9/NBA.png",
           "url": "https://stream04.xyz/libre/live1.php?stream=nba6",
           "isHost": "true",
@@ -80,7 +72,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "00:30 | [PRONTO] | NBA | Dallas Mavericks vs Brooklyn Nets",
+          "name": "00:30 | [EN VIVO] | NBA | Dallas Mavericks vs Brooklyn Nets",
           "image": "https://i.postimg.cc/52NTTWv9/NBA.png",
           "url": "https://stream04.xyz/libre/live1.php?stream=nba7",
           "isHost": "true",
