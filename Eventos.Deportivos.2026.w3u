@@ -4,19 +4,11 @@
   "image": "",
   "groups": [
     {
-      "name": "Agenda - Jueves, 17 De Diciembre De 2026",
+      "name": "Agenda - Viernes, 18 De Diciembre De 2026",
       "image": "",
       "stations": [
         {
-          "name": "20:45 | [EN VIVO] | COPA PORTUGAL | Benfica vs Tondela",
-          "image": "https://i.postimg.cc/MG0sps1h/primeira-liga.png",
-          "url": "https://streamxhd1.com/live1.php?stream=evento1",
-          "isHost": "true",
-          "referer": "https://streamxhd.com",
-          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        {
-          "name": "00:00 | [PRONTO] | NBA | Dallas Mavericks vs Philadelphia 76ers",
+          "name": "00:00 | [EN VIVO] | NBA | Dallas Mavericks vs Philadelphia 76ers",
           "image": "https://i.postimg.cc/52NTTWv9/NBA.png",
           "url": "https://streamxhd1.com/live1.php?stream=nba1",
           "isHost": "true",
@@ -24,7 +16,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "00:00 | [PRONTO] | NBA | Portland Trail Blazers vs Indiana Pacers",
+          "name": "00:00 | [EN VIVO] | NBA | Portland Trail Blazers vs Indiana Pacers",
           "image": "https://i.postimg.cc/52NTTWv9/NBA.png",
           "url": "https://streamxhd1.com/live1.php?stream=nba2",
           "isHost": "true",
