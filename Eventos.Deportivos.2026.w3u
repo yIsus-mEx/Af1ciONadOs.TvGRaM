@@ -8,15 +8,7 @@
       "image": "",
       "stations": [
         {
-          "name": "02:00 | [EN VIVO] | Boxeo | Adrián Curiel vs Pedro Guevara",
-          "image": "https://i.postimg.cc/QN12WbhH/UFC.png",
-          "url": "https://stream04.xyz/libre/live1.php?stream=espn2",
-          "isHost": "true",
-          "referer": "https://streamxhd.com",
-          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        {
-          "name": "11:30 | [PRONTO] | SERIE A | Fiorentina vs Bologna",
+          "name": "11:30 | [EN VIVO] | SERIE A | Fiorentina vs Bologna",
           "image": "https://i.postimg.cc/cChTB6Dy/Serie-A.png",
           "url": "https://streamxhd1.com/live1.php?stream=disney1",
           "isHost": "true",
@@ -24,7 +16,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "11:30 | [PRONTO] | SERIE A | Fiorentina vs Bologna",
+          "name": "11:30 | [EN VIVO] | SERIE A | Fiorentina vs Bologna",
           "image": "https://i.postimg.cc/cChTB6Dy/Serie-A.png",
           "url": "https://streamxhd1.com/live1.php?stream=espn",
           "isHost": "true",
@@ -32,7 +24,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "11:30 | [PRONTO] | SERIE A | Fiorentina vs Bologna",
+          "name": "11:30 | [EN VIVO] | SERIE A | Fiorentina vs Bologna",
           "image": "https://i.postimg.cc/cChTB6Dy/Serie-A.png",
           "url": "https://streamxhd1.com/live1.php?stream=espnar",
           "isHost": "true",
@@ -40,7 +32,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "12:30 | [PRONTO] | 2. BUNDESLIGA | Heidenheim vs Eintracht Braunschweig",
+          "name": "12:30 | [EN VIVO] | 2. BUNDESLIGA | Heidenheim vs Eintracht Braunschweig",
           "image": "https://i.postimg.cc/cLHkTMy3/Bundesliga.png",
           "url": "https://streamxhd1.com/live1.php?stream=disney2",
           "isHost": "true",
@@ -48,7 +40,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "12:30 | [PRONTO] | 2. BUNDESLIGA | Hannover 96 vs Kaiserslautern",
+          "name": "12:30 | [EN VIVO] | 2. BUNDESLIGA | Hannover 96 vs Kaiserslautern",
           "image": "https://i.postimg.cc/cLHkTMy3/Bundesliga.png",
           "url": "https://streamxhd1.com/live1.php?stream=fox1ar",
           "isHost": "true",
@@ -56,7 +48,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "12:30 | [PRONTO] | 2. BUNDESLIGA | Darmstadt 98 vs Greuther Fürth",
+          "name": "12:30 | [EN VIVO] | 2. BUNDESLIGA | Darmstadt 98 vs Greuther Fürth",
           "image": "https://i.postimg.cc/cLHkTMy3/Bundesliga.png",
           "url": "https://streamxhd1.com/live1.php?stream=disney3",
           "isHost": "true",
