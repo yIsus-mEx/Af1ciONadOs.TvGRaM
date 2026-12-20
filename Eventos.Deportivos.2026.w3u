@@ -8,55 +8,7 @@
       "image": "",
       "stations": [
         {
-          "name": "19:00 | [EN VIVO] | Boxeo | Anthony Cacace vs Nick Ball",
-          "image": "https://i.postimg.cc/QN12WbhH/UFC.png",
-          "url": "https://stream04.xyz/libre/live1.php?stream=espn2",
-          "isHost": "true",
-          "referer": "https://streamxhd.com",
-          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        {
-          "name": "20:00 | [EN VIVO] | LALIGA | Barcelona vs Real Sociedad",
-          "image": "https://i.postimg.cc/g2TS7XmQ/La-Liga.png",
-          "url": "https://stream04.xyz/libre/live1.php?stream=disney20",
-          "isHost": "true",
-          "referer": "https://streamxhd.com",
-          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        {
-          "name": "20:00 | [EN VIVO] | LALIGA | Barcelona vs Real Sociedad",
-          "image": "https://i.postimg.cc/g2TS7XmQ/La-Liga.png",
-          "url": "https://stream04.xyz/libre/live1.php?stream=espn",
-          "isHost": "true",
-          "referer": "https://streamxhd.com",
-          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        {
-          "name": "20:00 | [EN VIVO] | LALIGA | Barcelona vs Real Sociedad",
-          "image": "https://i.postimg.cc/g2TS7XmQ/La-Liga.png",
-          "url": "https://stream04.xyz/libre/live1.php?stream=espndeportes",
-          "isHost": "true",
-          "referer": "https://streamxhd.com",
-          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        {
-          "name": "20:00 | [EN VIVO] | LALIGA | Barcelona vs Real Sociedad",
-          "image": "https://i.postimg.cc/g2TS7XmQ/La-Liga.png",
-          "url": "https://stream04.xyz/libre/live1.php?stream=espnplus1",
-          "isHost": "true",
-          "referer": "https://streamxhd.com",
-          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        {
-          "name": "20:00 | [EN VIVO] | COPA DE FRANCIA | Saint-Pierre Milizac vs PSG",
-          "image": "",
-          "url": "https://stream04.xyz/libre/live1.php?stream=winplus",
-          "isHost": "true",
-          "referer": "https://streamxhd.com",
-          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        {
-          "name": "22:00 | [PRONTO] | NFL | Seattle Seahawks vs Philadelphia Eagles",
+          "name": "22:00 | [EN VIVO] | NFL | Seattle Seahawks vs Philadelphia Eagles",
           "image": "https://i.postimg.cc/NfxZdjKP/NFL.png",
           "url": "https://stream04.xyz/libre/live1.php?stream=espn3",
           "isHost": "true",
@@ -64,7 +16,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "22:30 | [PRONTO] | TROFEO DE CAMPEONES | River Plate vs Belgrano",
+          "name": "22:30 | [EN VIVO] | TROFEO DE CAMPEONES | River Plate vs Belgrano",
           "image": "",
           "url": "https://stream04.xyz/libre/live1.php?stream=espn5",
           "isHost": "true",
@@ -72,7 +24,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "22:30 | [PRONTO] | TROFEO DE CAMPEONES | River Plate vs Belgrano",
+          "name": "22:30 | [EN VIVO] | TROFEO DE CAMPEONES | River Plate vs Belgrano",
           "image": "",
           "url": "https://stream04.xyz/libre/live1.php?stream=espnpremium",
           "isHost": "true",
@@ -80,7 +32,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "22:30 | [PRONTO] | TROFEO DE CAMPEONES | River Plate vs Belgrano",
+          "name": "22:30 | [EN VIVO] | TROFEO DE CAMPEONES | River Plate vs Belgrano",
           "image": "",
           "url": "https://stream04.xyz/libre/live1.php?stream=tntsports",
           "isHost": "true",
@@ -88,7 +40,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "22:30 | [PRONTO] | TROFEO DE CAMPEONES | River Plate vs Belgrano",
+          "name": "22:30 | [EN VIVO] | TROFEO DE CAMPEONES | River Plate vs Belgrano",
           "image": "",
           "url": "https://stream04.xyz/libre/live1.php?stream=disney21",
           "isHost": "true",
@@ -96,7 +48,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "22:30 | [PRONTO] | TROFEO DE CAMPEONES | River Plate vs Belgrano",
+          "name": "22:30 | [EN VIVO] | TROFEO DE CAMPEONES | River Plate vs Belgrano",
           "image": "",
           "url": "https://stream04.xyz/libre/live1.php?stream=vix1",
           "isHost": "true",
@@ -104,7 +56,15 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "23:00 | [PRONTO] | NBA | Portland Trail Blazers vs Charlotte Hornets",
+          "name": "23:00 | [EN VIVO] | COPA COLOMBIA | Once Caldas vs América de Cali",
+          "image": "https://i.postimg.cc/59BDhCPY/Liga-Colombiana.png",
+          "url": "https://stream04.xyz/libre/live1.php?stream=winplus",
+          "isHost": "true",
+          "referer": "https://streamxhd.com",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        {
+          "name": "23:00 | [EN VIVO] | NBA | Portland Trail Blazers vs Charlotte Hornets",
           "image": "https://i.postimg.cc/52NTTWv9/NBA.png",
           "url": "https://stream04.xyz/libre/live1.php?stream=nba1",
           "isHost": "true",
@@ -112,9 +72,17 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "00:00 | [PRONTO] | NBA | Orlando Magic vs Atlanta Hawks",
+          "name": "00:00 | [EN VIVO] | NBA | Orlando Magic vs Atlanta Hawks",
           "image": "https://i.postimg.cc/52NTTWv9/NBA.png",
           "url": "https://stream04.xyz/libre/live1.php?stream=nba2",
+          "isHost": "true",
+          "referer": "https://streamxhd.com",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        {
+          "name": "01:00 | [PRONTO] | Partido de Despedida | The Last Dance - Teófilo Gutiérrez",
+          "image": "",
+          "url": "https://stream04.xyz/libre/live1.php?stream=espn",
           "isHost": "true",
           "referer": "https://streamxhd.com",
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
@@ -131,6 +99,14 @@
           "name": "02:00 | [PRONTO] | NBA | Los Angeles Lakers vs Denver Nuggets",
           "image": "https://i.postimg.cc/52NTTWv9/NBA.png",
           "url": "https://stream04.xyz/libre/live1.php?stream=nba4",
+          "isHost": "true",
+          "referer": "https://streamxhd.com",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        {
+          "name": "02:00 | [PRONTO] | Boxeo | Adrián Curiel vs Pedro Guevara",
+          "image": "https://i.postimg.cc/QN12WbhH/UFC.png",
+          "url": "https://stream04.xyz/libre/live1.php?stream=espn2",
           "isHost": "true",
           "referer": "https://streamxhd.com",
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
