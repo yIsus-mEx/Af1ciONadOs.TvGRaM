@@ -8,15 +8,7 @@
       "image": "",
       "stations": [
         {
-          "name": "17:00 | [PRONTO] | Copa Argentina 2027 | Sorteo Oficial",
-          "image": "https://i.postimg.cc/pr4HjQLB/Liga-Argentina.png",
-          "url": "https://streamxhd1.com/live1.php?stream=tycsports",
-          "isHost": "true",
-          "referer": "https://streamxhd.com",
-          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        {
-          "name": "17:00 | [PRONTO] | EUROLIGA | Besiktas vs Fenerbahce",
+          "name": "19:30 | [EN VIVO] | EUROLIGA | Virtus Bologna vs Real Madrid",
           "image": "",
           "url": "https://streamxhd1.com/live1.php?stream=dsportsplus",
           "isHost": "true",
@@ -107,6 +99,14 @@
           "name": "01:00 | [PRONTO] | NBA | Detroit Pistons vs Oklahoma City Thunder",
           "image": "https://i.postimg.cc/52NTTWv9/NBA.png",
           "url": "https://streamxhd1.com/live1.php?stream=nba2",
+          "isHost": "true",
+          "referer": "https://streamxhd.com",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        {
+          "name": "01:05 | [PRONTO] | Liga Nacional Básquet | Lanús vs San Lorenzo",
+          "image": "",
+          "url": "https://streamxhd1.com/live1.php?stream=tycsports",
           "isHost": "true",
           "referer": "https://streamxhd.com",
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
