@@ -4,73 +4,9 @@
   "image": "",
   "groups": [
     {
-      "name": "Agenda - Martes, 22 De Diciembre De 2026",
+      "name": "Agenda - Miércoles, 23 De Diciembre De 2026",
       "image": "",
       "stations": [
-        {
-          "name": "19:30 | [EN VIVO] | EUROLIGA | Virtus Bologna vs Real Madrid",
-          "image": "",
-          "url": "https://streamxhd1.com/live1.php?stream=dsportsplus",
-          "isHost": "true",
-          "referer": "https://streamxhd.com",
-          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        {
-          "name": "20:00 | [EN VIVO] | SUPERCOPA DE ITALIA - FINAL | Inter de Milán vs Lazio",
-          "image": "",
-          "url": "https://streamxhd1.com/live1.php?stream=dsports",
-          "isHost": "true",
-          "referer": "https://streamxhd.com",
-          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        {
-          "name": "20:00 | [EN VIVO] | SUPERCOPA DE ITALIA - FINAL | Inter de Milán vs Lazio",
-          "image": "",
-          "url": "https://streamxhd1.com/live1.php?stream=dsportspe",
-          "isHost": "true",
-          "referer": "https://streamxhd.com",
-          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        {
-          "name": "20:00 | [EN VIVO] | SUPERCOPA DE ITALIA - FINAL | Inter de Milán vs Lazio",
-          "image": "",
-          "url": "https://streamxhd1.com/live1.php?stream=dsportscl",
-          "isHost": "true",
-          "referer": "https://streamxhd.com",
-          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        {
-          "name": "20:00 | [EN VIVO] | SUPERCOPA DE ITALIA - FINAL | Inter de Milán vs Lazio",
-          "image": "",
-          "url": "https://streamxhd1.com/live1.php?stream=dsportscol",
-          "isHost": "true",
-          "referer": "https://streamxhd.com",
-          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        {
-          "name": "20:00 | [EN VIVO] | SUPERCOPA DE ITALIA - FINAL | Inter de Milán vs Lazio",
-          "image": "",
-          "url": "https://streamxhd1.com/live1.php?stream=dsportsar",
-          "isHost": "true",
-          "referer": "https://streamxhd.com",
-          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        {
-          "name": "20:00 | [EN VIVO] | SUPERCOPA DE ITALIA - FINAL | Inter de Milán vs Lazio",
-          "image": "",
-          "url": "https://streamxhd1.com/live1.php?stream=telemundo",
-          "isHost": "true",
-          "referer": "https://streamxhd.com",
-          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        {
-          "name": "20:45 | [EN VIVO] | PRIMEIRA LIGA | Sporting CP vs Estoril Praia",
-          "image": "https://i.postimg.cc/MG0sps1h/primeira-liga.png",
-          "url": "https://streamxhd1.com/live1.php?stream=dsports2",
-          "isHost": "true",
-          "referer": "https://streamxhd.com",
-          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
         {
           "name": "00:00 | [PRONTO] | Liga Profesional de Béisbol | Caimanes de Barranquilla vs Leones BBC",
           "image": "https://i.postimg.cc/SsCTWBXL/MLB.png",
