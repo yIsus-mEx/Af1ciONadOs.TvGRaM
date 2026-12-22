@@ -8,14 +8,6 @@
       "image": "",
       "stations": [
         {
-          "name": "00:00 | [EN VIVO] | Copa de Campeones 2027 | Sorteo Oficial",
-          "image": "",
-          "url": "https://streamxhd1.com/live1.php?stream=disney2",
-          "isHost": "true",
-          "referer": "https://streamxhd.com",
-          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        {
           "name": "00:00 | [EN VIVO] | NBA | Philadelphia 76ers vs Charlotte Hornets",
           "image": "https://i.postimg.cc/52NTTWv9/NBA.png",
           "url": "https://streamxhd1.com/live1.php?stream=nba1",
