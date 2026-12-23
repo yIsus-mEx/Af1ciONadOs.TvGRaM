@@ -4,25 +4,9 @@
   "image": "",
   "groups": [
     {
-      "name": "Agenda - Miércoles, 23 De Diciembre De 2026",
+      "name": "Agenda - Jueves, 24 De Diciembre De 2026",
       "image": "",
       "stations": [
-        {
-          "name": "16:00 | [PRONTO] | EUROLIGA | Dubai Basketball vs Panathinaikos",
-          "image": "https://i.postimg.cc/52NTTWv9/NBA.png",
-          "url": "https://stream04.xyz/libre/live1.php?stream=dsportsplus",
-          "isHost": "true",
-          "referer": "https://streamxhd.com",
-          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        {
-          "name": "16:00 | [PRONTO] | SUPERCOPA ARABIA SAUDITA - FINAL | Al Nassr vs Al Ahli",
-          "image": "",
-          "url": "https://stream04.xyz/libre/live1.php?stream=fox_deportes_usa",
-          "isHost": "true",
-          "referer": "https://streamxhd.com",
-          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
         {
           "name": "00:00 | [PRONTO] | NBA | Detroit Pistons vs Atlanta Hawks",
           "image": "https://i.postimg.cc/52NTTWv9/NBA.png",
