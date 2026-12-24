@@ -4,17 +4,9 @@
   "image": "",
   "groups": [
     {
-      "name": "Agenda - Jueves, 24 De Diciembre De 2026",
+      "name": "Agenda - Viernes, 25 De Diciembre De 2026",
       "image": "",
       "stations": [
-        {
-          "name": "19:30 | [EN VIVO] | NEW MEXICO BOWL | Wyoming vs Tulane",
-          "image": "",
-          "url": "https://streamxhd1.com/live1.php?stream=espndeportes",
-          "isHost": "true",
-          "referer": "https://streamxhd.com",
-          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
         {
           "name": "01:15 | [PRONTO] | NFL | Houston Texans vs Philadelphia Eagles",
           "image": "https://i.postimg.cc/NfxZdjKP/NFL.png",
