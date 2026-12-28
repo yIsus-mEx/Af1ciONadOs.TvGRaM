@@ -8,39 +8,7 @@
       "image": "",
       "stations": [
         {
-          "name": "20:30 | [EN VIVO] | NBA | Oklahoma City Thunder vs Houston Rockets",
-          "image": "https://i.postimg.cc/52NTTWv9/NBA.png",
-          "url": "https://streamxhd1.com/live1.php?stream=nba1",
-          "isHost": "true",
-          "referer": "https://streamxhd.com",
-          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        {
-          "name": "21:25 | [EN VIVO] | NFL | San Francisco 49ers vs Kansas City Chiefs",
-          "image": "https://i.postimg.cc/NfxZdjKP/NFL.png",
-          "url": "https://streamxhd1.com/live1.php?stream=espn5",
-          "isHost": "true",
-          "referer": "https://streamxhd.com",
-          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        {
-          "name": "21:25 | [EN VIVO] | NFL | San Francisco 49ers vs Kansas City Chiefs",
-          "image": "https://i.postimg.cc/NfxZdjKP/NFL.png",
-          "url": "https://streamxhd1.com/live1.php?stream=fox2ar",
-          "isHost": "true",
-          "referer": "https://streamxhd.com",
-          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        {
-          "name": "21:25 | [EN VIVO] | NFL | San Francisco 49ers vs Kansas City Chiefs",
-          "image": "https://i.postimg.cc/NfxZdjKP/NFL.png",
-          "url": "https://streamxhd1.com/live1.php?stream=canal5mx",
-          "isHost": "true",
-          "referer": "https://streamxhd.com",
-          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        {
-          "name": "23:00 | [PRONTO] | NBA | Charlotte Hornets vs Miami Heat",
+          "name": "23:00 | [EN VIVO] | NBA | Charlotte Hornets vs Miami Heat",
           "image": "https://i.postimg.cc/52NTTWv9/NBA.png",
           "url": "https://streamxhd1.com/live1.php?stream=nba2",
           "isHost": "true",
@@ -48,7 +16,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "23:00 | [PRONTO] | NBA | Brooklyn Nets vs New York Knicks",
+          "name": "23:00 | [EN VIVO] | NBA | Brooklyn Nets vs New York Knicks",
           "image": "https://i.postimg.cc/52NTTWv9/NBA.png",
           "url": "https://streamxhd1.com/live1.php?stream=nba3",
           "isHost": "true",
@@ -56,7 +24,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "23:00 | [PRONTO] | NBA | Milwaukee Bucks vs Orlando Magic",
+          "name": "23:00 | [EN VIVO] | NBA | Milwaukee Bucks vs Orlando Magic",
           "image": "https://i.postimg.cc/52NTTWv9/NBA.png",
           "url": "https://streamxhd1.com/live1.php?stream=nba4",
           "isHost": "true",
@@ -64,7 +32,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "23:00 | [PRONTO] | NBA | Washington Wizards vs Cleveland Cavaliers",
+          "name": "23:00 | [EN VIVO] | NBA | Washington Wizards vs Cleveland Cavaliers",
           "image": "https://i.postimg.cc/52NTTWv9/NBA.png",
           "url": "https://streamxhd1.com/live1.php?stream=nba5",
           "isHost": "true",
@@ -72,7 +40,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "23:00 | [PRONTO] | NBA | Utah Jazz vs Sacramento Kings",
+          "name": "23:00 | [EN VIVO] | NBA | Utah Jazz vs Sacramento Kings",
           "image": "https://i.postimg.cc/52NTTWv9/NBA.png",
           "url": "https://streamxhd1.com/live1.php?stream=nba6",
           "isHost": "true",
@@ -80,7 +48,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "00:00 | [PRONTO] | NBA | Portland Trail Blazers vs Detroit Pistons",
+          "name": "00:00 | [EN VIVO] | NBA | Portland Trail Blazers vs Detroit Pistons",
           "image": "https://i.postimg.cc/52NTTWv9/NBA.png",
           "url": "https://streamxhd1.com/live1.php?stream=nba7",
           "isHost": "true",
@@ -88,7 +56,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "00:00 | [PRONTO] | NBA | Atlanta Hawks vs San Antonio Spurs",
+          "name": "00:00 | [EN VIVO] | NBA | Atlanta Hawks vs San Antonio Spurs",
           "image": "https://i.postimg.cc/52NTTWv9/NBA.png",
           "url": "https://streamxhd1.com/live1.php?stream=nba8",
           "isHost": "true",
@@ -96,7 +64,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "01:00 | [PRONTO] | NBA | Indiana Pacers vs Denver Nuggets",
+          "name": "01:00 | [EN VIVO] | NBA | Indiana Pacers vs Denver Nuggets",
           "image": "https://i.postimg.cc/52NTTWv9/NBA.png",
           "url": "https://streamxhd1.com/live1.php?stream=nba9",
           "isHost": "true",
@@ -104,7 +72,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "01:05 | [PRONTO] | LIGA NACIONAL DE BÁSQUET | Olímpico vs Quimsa",
+          "name": "01:05 | [EN VIVO] | LIGA NACIONAL DE BÁSQUET | Olímpico vs Quimsa",
           "image": "",
           "url": "https://streamxhd1.com/live1.php?stream=tycsports",
           "isHost": "true",
@@ -112,7 +80,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "01:20 | [PRONTO] | NFL | Jacksonville Jaguars vs Dallas Cowboys",
+          "name": "01:20 | [EN VIVO] | NFL | Jacksonville Jaguars vs Dallas Cowboys",
           "image": "https://i.postimg.cc/NfxZdjKP/NFL.png",
           "url": "https://streamxhd1.com/live1.php?stream=espn2",
           "isHost": "true",
@@ -120,7 +88,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "01:20 | [PRONTO] | NFL | Jacksonville Jaguars vs Dallas Cowboys",
+          "name": "01:20 | [EN VIVO] | NFL | Jacksonville Jaguars vs Dallas Cowboys",
           "image": "https://i.postimg.cc/NfxZdjKP/NFL.png",
           "url": "https://streamxhd1.com/live1.php?stream=espn2ar",
           "isHost": "true",
@@ -128,7 +96,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "01:20 | [PRONTO] | NFL | Jacksonville Jaguars vs Dallas Cowboys",
+          "name": "01:20 | [EN VIVO] | NFL | Jacksonville Jaguars vs Dallas Cowboys",
           "image": "https://i.postimg.cc/NfxZdjKP/NFL.png",
           "url": "https://streamxhd1.com/live1.php?stream=telemundo",
           "isHost": "true",
@@ -136,7 +104,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "01:30 | [PRONTO] | NBA | Minnesota Timberwolves vs Golden State Warriors",
+          "name": "01:30 | [EN VIVO] | NBA | Minnesota Timberwolves vs Golden State Warriors",
           "image": "https://i.postimg.cc/52NTTWv9/NBA.png",
           "url": "https://streamxhd1.com/live1.php?stream=nba10",
           "isHost": "true",
@@ -195,6 +163,22 @@
           "name": "18:00 | [PRONTO] | PRIMEIRA LIGA | Marítimo vs Sporting Braga",
           "image": "https://i.postimg.cc/MG0sps1h/primeira-liga.png",
           "url": "https://streamxhd1.com/live1.php?stream=dsportsar",
+          "isHost": "true",
+          "referer": "https://streamxhd.com",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        {
+          "name": "00:00 | [PRONTO] | Liga Profesional de Béisbol | Vaqueros de Montería vs Leones de Barranquilla",
+          "image": "https://i.postimg.cc/SsCTWBXL/MLB.png",
+          "url": "https://streamxhd1.com/live1.php?stream=espn5",
+          "isHost": "true",
+          "referer": "https://streamxhd.com",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        {
+          "name": "00:30 | [PRONTO] | NBA | New Orleans Pelicans vs Toronto Raptors",
+          "image": "https://i.postimg.cc/52NTTWv9/NBA.png",
+          "url": "https://streamxhd1.com/live1.php?stream=nba1",
           "isHost": "true",
           "referer": "https://streamxhd.com",
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
