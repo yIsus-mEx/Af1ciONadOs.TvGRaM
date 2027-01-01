@@ -4,19 +4,11 @@
   "image": "",
   "groups": [
     {
-      "name": "Agenda - Jueves, 31 De Diciembre De 2026",
+      "name": "Agenda - Viernes, 01 De Enero De 2027",
       "image": "",
       "stations": [
         {
-          "name": "23:00 | [EN VIVO] | NBA | Brooklyn Nets vs Sacramento Kings",
-          "image": "https://i.postimg.cc/52NTTWv9/NBA.png",
-          "url": "https://streamxhd1.com/live1.php?stream=nba6",
-          "isHost": "true",
-          "referer": "https://streamxhd.com",
-          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        {
-          "name": "01:00 | [PRONTO] | NBA | Los Angeles Lakers vs New Orleans Pelicans",
+          "name": "01:00 | [EN VIVO] | NBA | Los Angeles Lakers vs New Orleans Pelicans",
           "image": "https://i.postimg.cc/52NTTWv9/NBA.png",
           "url": "https://streamxhd1.com/live1.php?stream=nba7",
           "isHost": "true",
@@ -24,7 +16,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "01:00 | [PRONTO] | NBA | Miami Heat vs Oklahoma City Thunder",
+          "name": "01:00 | [EN VIVO] | NBA | Miami Heat vs Oklahoma City Thunder",
           "image": "https://i.postimg.cc/52NTTWv9/NBA.png",
           "url": "https://streamxhd1.com/live1.php?stream=nba8",
           "isHost": "true",
@@ -32,7 +24,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "01:15 | [PRONTO] | NFL | Baltimore Ravens vs Cincinnati Bengals",
+          "name": "01:15 | [EN VIVO] | NFL | Baltimore Ravens vs Cincinnati Bengals",
           "image": "https://i.postimg.cc/NfxZdjKP/NFL.png",
           "url": "https://streamxhd1.com/live1.php?stream=espn5",
           "isHost": "true",
@@ -40,7 +32,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "01:15 | [PRONTO] | NFL | Baltimore Ravens vs Cincinnati Bengals",
+          "name": "01:15 | [EN VIVO] | NFL | Baltimore Ravens vs Cincinnati Bengals",
           "image": "https://i.postimg.cc/NfxZdjKP/NFL.png",
           "url": "https://streamxhd1.com/live1.php?stream=fox3ar",
           "isHost": "true",
@@ -48,7 +40,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "02:00 | [PRONTO] | NBA | New York Knicks vs Phoenix Suns",
+          "name": "02:00 | [EN VIVO] | NBA | New York Knicks vs Phoenix Suns",
           "image": "https://i.postimg.cc/52NTTWv9/NBA.png",
           "url": "https://streamxhd1.com/live1.php?stream=nba9",
           "isHost": "true",
@@ -56,7 +48,7 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "02:00 | [PRONTO] | United Cup | Croacia vs Kazajistán",
+          "name": "02:00 | [EN VIVO] | United Cup | Croacia vs Kazajistán",
           "image": "",
           "url": "https://streamxhd1.com/live1.php?stream=tycsports",
           "isHost": "true",
