@@ -8,7 +8,15 @@
       "image": "",
       "stations": [
         {
-          "name": "12:30 | [PRONTO] | CHAMPIONSHIP | Millwall vs Wolverhampton Wanderers",
+          "name": "16:30 | [PRONTO] | SAUDI PRO LEAGUE | Al Nassr vs Al Hilal",
+          "image": "",
+          "url": "https://streamxhd1.com/live1.php?stream=fox_deportes_usa",
+          "isHost": "true",
+          "referer": "https://streamxhd.com",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        {
+          "name": "17:30 | [PRONTO] | CHAMPIONSHIP | Burnley vs Sheffield United",
           "image": "",
           "url": "https://streamxhd1.com/live1.php?stream=espn5",
           "isHost": "true",
@@ -16,17 +24,9 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         {
-          "name": "12:30 | [PRONTO] | CHAMPIONSHIP | Millwall vs Wolverhampton Wanderers",
+          "name": "17:30 | [PRONTO] | CHAMPIONSHIP | Burnley vs Sheffield United",
           "image": "",
           "url": "https://streamxhd1.com/live1.php?stream=fox1ar",
-          "isHost": "true",
-          "referer": "https://streamxhd.com",
-          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        {
-          "name": "16:30 | [PRONTO] | SAUDI PRO LEAGUE | Al Nassr vs Al Hilal",
-          "image": "",
-          "url": "https://streamxhd1.com/live1.php?stream=fox_deportes_usa",
           "isHost": "true",
           "referer": "https://streamxhd.com",
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
